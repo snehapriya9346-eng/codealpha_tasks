@@ -1,0 +1,25 @@
+BOOK SENTIMENT ANALYSIS REPORT
+==============================
+Dataset: books_dataset.csv
+Total Books: 1000
+
+Counts:
+- Positive: 375
+- Neutral: 203
+- Negative: 422
+
+Percentage Breakdown:
+Sentiment
+Negative    42.2
+Positive    37.5
+Neutral     20.3
+
+Average Price by Sentiment:
+Sentiment
+Negative    34.68
+Neutral     34.69
+Positive    35.72
+
+Highest Priced Positive Book:
+Title: The Barefoot Contessa Cookbook
+Price: £59.92

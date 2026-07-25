@@ -1,0 +1,42 @@
+
+================ EDA SUMMARY ================
+
+Dataset Shape : (1000, 5)
+
+Columns :
+['Title', 'Price', 'Availability', 'Rating', 'URL']
+
+Missing Values :
+Title           0
+Price           0
+Availability    0
+Rating          0
+URL             0
+dtype: int64
+
+Average Price : £35.07
+Maximum Price : £59.99
+Minimum Price : £10.00
+Median Price  : £35.98
+
+Rating Distribution :
+Rating
+1    226
+3    203
+5    196
+2    196
+4    179
+Name: count, dtype: int64
+
+Availability :
+Availability
+In stock    1000
+Name: count, dtype: int64
+
+Most Expensive Book :
+The Perfect Play (Play by Play #1)
+Price : £59.99
+
+Cheapest Book :
+An Abundance of Katherines
+Price : £10.0
